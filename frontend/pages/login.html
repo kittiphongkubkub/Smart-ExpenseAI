@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบ - Smart ExpenseAI</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="w-full max-w-md px-4">
+    <!-- Logo/Header -->
+    <div class="text-center mb-8">
+      <div class="text-6xl mb-4">💰</div>
+      <h1 class="text-4xl font-bold text-white mb-2">Smart ExpenseAI</h1>
+      <p class="text-white text-opacity-90">ระบบจัดการรายรับรายจ่ายอัจฉริยะ</p>
+    </div>
+
+    <!-- Login Form -->
+    <div class="bg-white rounded-2xl shadow-2xl p-8">
+      <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">เข้าสู่ระบบ</h2>
+      
+      <form id="loginForm" class="space-y-4">
+        <div>
+          <label class="label">อีเมล</label>
+          <input 
+            type="email" 
+            id="email" 
+            class="input-field" 
+            placeholder="example@email.com"
+            required
+          >
+        </div>
+
+        <div>
+          <label class="label">รหัสผ่าน</label>
+          <input 
+            type="password" 
+            id="password" 
+            class="input-field" 
+            placeholder="••••••••"
+            required
+          >
+        </div>
+
+        <div id="errorMessage" class="hidden bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm"></div>
+
+        <button type="submit" class="btn-primary w-full">
+          เข้าสู่ระบบ
+        </button>
+      </form>
+
+      <div class="mt-6 text-center">
+        <p class="text-gray-600">
+          ยังไม่มีบัญชี? 
+          <a href="/register" class="text-primary-600 hover:text-primary-700 font-medium">
+            สมัครสมาชิก
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center mt-6 text-white text-sm text-opacity-80">
+      © 2025 Smart ExpenseAI. All rights reserved.
+    </div>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  
+  <script src="../js/firebase-init.js"></script>
+  <script src="../js/auth.js"></script>
+</body>
+</html>
